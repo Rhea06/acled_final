@@ -13,3 +13,6 @@ wheels/
 *.tgz
 spark-*
 spark-*/
+.venv/
+__pycache__/
+*.parquet
